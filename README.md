@@ -4,7 +4,7 @@ I’m [Kacper Bernecki](https://bernecki.dev/en). I build software around the po
 
 ## Systems in practice
 
-- [B-AI · When should an AI assistant stop?](b-ai.md) — a draft, a reviewer and a clear limit on what the demo proves.
+- [B-AI · A reply and a refund need separate approvals](b-ai.md) — follow a late delivery through a CRM case and a [working review example](https://bernecki.dev/en/engineering/b-ai/).
 - [StarCars · Save the callback first](starcars.md) — keep an enquiry usable when a mobile session ends early.
 - [Cardevo · Preview or issued pass?](cardevo.md) — separate a Wallet preview from a real enrolment.
 - [B-CRM · Make ownership visible](b-crm.md) — let a team distinguish unassigned work from work already in progress.
