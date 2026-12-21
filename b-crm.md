@@ -27,7 +27,7 @@ A realistic walkthrough needs enough state to explain the work. I separated demo
 
 The guided demo shows different counts for assigned and unassigned enquiries and a walkthrough of the team view. The figures in the screenshot are sample data.
 
-[Open the demo](https://demo-crm.bernecki.dev/) · [View the walkthrough](https://bernecki.dev/b-crm-case-study)
+[Open the demo](https://demo-crm.bernecki.dev/) · [View the walkthrough](https://bernecki.dev/en/case-studies/b-crm)
 
 ![B-CRM admin dashboard with sample records and a guided tour](images/b-crm.jpg)
 

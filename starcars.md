@@ -27,7 +27,7 @@ A partial submission is valid. An update must preserve the initial request, and 
 
 The site exposes the vehicle import calculator and enquiry flow. The form design supports a callback before all vehicle details are known. I have no controlled conversion comparison to report.
 
-[Visit StarCars](https://www.star-cars.us/) · [View the project](https://bernecki.dev/case-studies/starcars)
+[Visit StarCars](https://www.star-cars.us/) · [View the project](https://bernecki.dev/en/case-studies/starcars) · [Test an interrupted enquiry](https://bernecki.dev/en/engineering/starcars/)
 
 ![Public StarCars vehicle import site](images/starcars.jpg)
 
